@@ -95,9 +95,12 @@ Backend-Projekt für eine Video-Plattform mit Django. Ich habe mich dabei unter 
 
 Sobald die öffentlich erreichbaren Projekt-URLs und Screenshots bereitstehen, ergänze ich sie hier. So können Interessierte die Anwendungen nicht nur im Code, sondern auch direkt in Aktion kennenlernen.
 
+Mein Frontend-Portfolio findest du unter [www.max-mejder.de](https://www.max-mejder.de).
+
 ## Kontakt
 
-[Mein GitHub-Profil](https://github.com/rmmejder-DA)
+- [Frontend-Portfolio](https://www.max-mejder.de)
+- [Mein GitHub-Profil](https://github.com/rmmejder-DA)
 
 ---
 
