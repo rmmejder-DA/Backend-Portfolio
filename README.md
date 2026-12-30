@@ -36,6 +36,8 @@ Backend für ein Kanban-Board, mit dem Boards, Aufgaben und Kommentare verwaltet
 
 [Repository auf GitHub suchen](https://github.com/rmmejder-DA?tab=repositories&q=KanMind)
 
+**Live-Demo:** [KanMind - Dashboard](https://www.kanmind.max-mejder.de/pages/auth/login.html)
+
 ### 2. Coderr | Dienstleistungs-Marktplatz
 
 REST-API für einen Marktplatz, auf dem Dienstleistungen angeboten, bestellt und bewertet werden können.
