@@ -67,6 +67,7 @@ Backend, das aus einem YouTube-Video ein Quiz mit zehn Fragen erstellt.
 **Technologien:** Python · Django · Django REST Framework · KI-APIs
 
 [Repository auf GitHub suchen](https://github.com/rmmejder-DA?tab=repositories&q=Quizly)
+
 **Live-Demo:** kommt später...
 ---
 
