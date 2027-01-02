@@ -52,6 +52,8 @@ REST-API für einen Marktplatz, auf dem Dienstleistungen angeboten, bestellt und
 
 [Repository auf GitHub suchen](https://github.com/rmmejder-DA?tab=repositories&q=Coderr)
 
+**Live-Demo:** [Coderr - Marktplatz](https://coderr.max-mejder.de/)
+
 ### 3. Quizly | Quizgenerator mit KI
 
 Backend, das aus einem YouTube-Video ein Quiz mit zehn Fragen erstellt.
@@ -65,15 +67,7 @@ Backend, das aus einem YouTube-Video ein Quiz mit zehn Fragen erstellt.
 **Technologien:** Python · Django · Django REST Framework · KI-APIs
 
 [Repository auf GitHub suchen](https://github.com/rmmejder-DA?tab=repositories&q=Quizly)
-
-### 4. Videoflix | Video-Plattform
-
-Backend-Projekt für eine Video-Plattform mit Django. Ich habe mich dabei unter anderem mit Docker und PostgreSQL beschäftigt.
-
-**Technologien:** Python · Django · Docker · PostgreSQL
-
-[Repository auf GitHub suchen](https://github.com/rmmejder-DA?tab=repositories&q=Videoflix)
-
+**Live-Demo:** kommt später...
 ---
 
 ## Technischer Schwerpunkt
